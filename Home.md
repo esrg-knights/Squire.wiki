@@ -10,7 +10,7 @@ Squire uses Django as the framework. Please check out the [Django documentation]
 Squire consists of a stack of modules that have been developed over time.
 
 ### Utils
-Utils contains functionality that continues on the django project without being specefied to this project. This includes additional testing tools, several view mixins and the root code for [ViewCollectives](https://github.com/esrg-knights/Squire/wiki/ViewCollectives).
+Utils contains functionality that continues on the django project without being specefied to this project. This includes additional [testing tools](https://github.com/esrg-knights/Squire/wiki/Testing-code), several view mixins and the root code for [ViewCollectives](https://github.com/esrg-knights/Squire/wiki/ViewCollectives).
 ### Core
 Core contains core functionality for Squire. This includes setting up the dynanmic registry, some login logic, error handling, Martor Markdown logic and the root page design of the website.
 
