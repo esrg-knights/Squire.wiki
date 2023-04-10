@@ -1,11 +1,12 @@
 # ViewCollectives 
 ViewCollectives are similar to Django admin pages as in that they represent a standalone section of the site that is constructed automatically. Each ViewCollective is initiated by a registry instance:
 
-_Class_ **ViewCollectiveRegistry**(_collective_namespace, folder_name, config_class=None_)  
+_Class_ **ViewCollectiveRegistry**(_collective_namespace, folder_name, config_class=None, root_namespace=None_)  
 
 `collective_namespace`: The url namespace for pages. E.g. 'my_registry' would allow reverse("my_registry:my_page")  
 `folder_name`: Folder name in which config files can be found. Automatically searches all registered modules  
 `config_class = None`: The type of class that contains config information. Defaults to ViewCollectiveConfig  
+`root_namespace = None`: Namespace the registry is located in (if any)
 
 
 
