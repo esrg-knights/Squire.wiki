@@ -107,7 +107,7 @@ symbols [
 # This rule blocks all emails sent to this address.
 #   Note how this rule has a lower priority than the allow-rule
 priority = 10;
-rcpt = "/^(leden@kotkt\.nl|activities@kotkt\.nl|commissies@kotkt\.nl)$/";
+rcpt = "/^(leden@example\.com|activities@example\.com|commissies@example\.com)$/";
 
 apply "default" {
     EXTERNAL_MAILBOX_TO_ALIAS = 9999.0;
@@ -119,7 +119,7 @@ symbols [
 
 
 ### Setup (Production & Development)
-Squire knows where to connect through `squire/mailcowconfig.json` (or `squire/config/mailcowconfig.json` in later versions of Squire). An example config is located in `squire/example_configs/mailcowconfig.json`. A brief explanation of all the config is detailed below. Note that production and development utilise the same Mailcow server. In Development (`DEBUG = True`), all configuration Squire does in Mailcow is prefixed with `[DEV]`.
+Squire knows where to connect through `squire/mailcowconfig.json` (or `squire/config/mailcowconfig.json` in later versions of Squire). An example config is located in [`squire/example_configs/mailcowconfig.json`](https://github.com/esrg-knights/Squire/blob/master/squire/example_configs/mailcowconfig.json). A brief explanation of all the config is detailed below. Note that production and development utilise the same Mailcow server. In Development (`DEBUG = True`), all configuration Squire does in Mailcow is prefixed with `[DEV]`.
 
 > :information_source: To connect to the Mailcow server, you'll need to explicitly load the relevant settings: `python manage.py runserver --settings squire.settings_mailcow`
 
